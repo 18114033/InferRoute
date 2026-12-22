@@ -1,0 +1,4 @@
+# Optional local Transformers backend. Install only if you want to run it.
+transformers
+torch
+safetensors

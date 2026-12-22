@@ -1,0 +1,10 @@
+{
+  "metadata": {
+    "purpose": "small real-model QA regression",
+    "dataset": "examples/inferroute-qa-real.jsonl"
+  },
+  "backends": [
+    {"name": "openai-fast", "type": "openai", "model": "gpt-4.1-mini"},
+    {"name": "openai-capable", "type": "openai", "model": "gpt-4.1"}
+  ]
+}

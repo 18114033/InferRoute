@@ -1,0 +1,4 @@
+{"category":"factual","prompt":"What is a vector database?"}
+{"category":"factual","prompt":"What does p95 latency mean?"}
+{"category":"reasoning","prompt":"Explain step by step how to choose between a quantized local model and a hosted API for a long RAG prompt."}
+{"category":"context","prompt":"According to the provided document context, compare two deployment strategies and analyze their reliability tradeoffs."}

@@ -1,0 +1,4 @@
+{"prompt":"What is 2 + 2? Answer with only the number.","expected":"4","category":"arithmetic"}
+{"prompt":"What is the capital of France? Answer with one word.","expected":"Paris","category":"factual"}
+{"prompt":"Return valid JSON with one key named answer and the value yes.","expected":"answer","category":"structured"}
+{"prompt":"Complete this sentence with one word: The sun rises in the ___.","expected":"east","category":"completion"}

@@ -1,0 +1,8 @@
+{
+  "machine": "replace with output of system_profiler SPHardwareDataType",
+  "os": "replace with sw_vers",
+  "python": "replace with python3 --version",
+  "llama_cpp": "replace with llama-cli --version",
+  "threads": "record the --threads value used",
+  "gpu_or_acceleration": "record Metal/CPU setting"
+}

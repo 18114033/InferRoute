@@ -1,0 +1,25 @@
+{
+  "metadata": {
+    "comparison": "same model family and revision; only GGUF quantization differs",
+    "hardware_file": "examples/inferroute.hardware.example.json",
+    "notes": "Replace model paths with locally downloaded files before running."
+  },
+  "backends": [
+    {
+      "name": "qwen-0.5b-fp16-gguf",
+      "type": "llama_cpp",
+      "executable": "/path/to/llama-cli",
+      "model": "/path/to/Qwen2.5-0.5B-Instruct-f16.gguf",
+      "model_family": "Qwen2.5-0.5B-Instruct",
+      "quantization": "F16"
+    },
+    {
+      "name": "qwen-0.5b-int4-gguf",
+      "type": "llama_cpp",
+      "executable": "/path/to/llama-cli",
+      "model": "/path/to/Qwen2.5-0.5B-Instruct-Q4_K_M.gguf",
+      "model_family": "Qwen2.5-0.5B-Instruct",
+      "quantization": "Q4_K_M"
+    }
+  ]
+}

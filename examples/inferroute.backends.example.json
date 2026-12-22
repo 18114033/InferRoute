@@ -1,0 +1,21 @@
+{
+  "backends": [
+    {
+      "name": "hf-smollm2-360m",
+      "type": "transformers",
+      "model": "HuggingFaceTB/SmolLM2-360M-Instruct"
+    },
+    {
+      "name": "gguf-qwen-0.5b",
+      "type": "llama_cpp",
+      "executable": "/path/to/llama-cli",
+      "model": "/path/to/Qwen2.5-0.5B-Instruct-Q4_K_M.gguf"
+    },
+    {
+      "name": "openai-fast",
+      "type": "openai",
+      "model": "gpt-4.1-mini",
+      "cost_per_1k_output": 0.0
+    }
+  ]
+}

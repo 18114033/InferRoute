@@ -1,0 +1,98 @@
+{
+  "questions": 4,
+  "warmups_per_query": 1,
+  "backends": {
+    "tiny-fast": {
+      "passed": 1,
+      "accuracy": 0.25,
+      "records": [
+        {
+          "prompt": "What is 2 + 2? Answer with only the number.",
+          "expected": "4",
+          "response": "Fast local response: What is 2 + 2? Answer with only the number.",
+          "passed": false,
+          "ttft_ms": 0.001332999999992257,
+          "latency_ms": 0.0013749999999979057,
+          "input_tokens": 10,
+          "output_tokens": 13
+        },
+        {
+          "prompt": "What is the capital of France? Answer with one word.",
+          "expected": "Paris",
+          "response": "Fast local response: What is the capital of France? Answer with one word.",
+          "passed": false,
+          "ttft_ms": 0.0013339999999917307,
+          "latency_ms": 0.0013749999999979057,
+          "input_tokens": 10,
+          "output_tokens": 13
+        },
+        {
+          "prompt": "Return valid JSON with one key named answer and the value yes.",
+          "expected": "answer",
+          "response": "Fast local response: Return valid JSON with one key named answer and the value yes.",
+          "passed": true,
+          "ttft_ms": 0.0014170000000035543,
+          "latency_ms": 0.001500000000015378,
+          "input_tokens": 12,
+          "output_tokens": 15
+        },
+        {
+          "prompt": "Complete this sentence with one word: The sun rises in the ___.",
+          "expected": "east",
+          "response": "Fast local response: Complete this sentence with one word: The sun rises in the ___.",
+          "passed": false,
+          "ttft_ms": 0.0013749999999979057,
+          "latency_ms": 0.0014170000000035543,
+          "input_tokens": 12,
+          "output_tokens": 15
+        }
+      ]
+    },
+    "tiny-capable": {
+      "passed": 1,
+      "accuracy": 0.25,
+      "records": [
+        {
+          "prompt": "What is 2 + 2? Answer with only the number.",
+          "expected": "4",
+          "response": "Reasoning-capable local response: What is 2 + 2? Answer with only the number.",
+          "passed": false,
+          "ttft_ms": 0.0012499999999804334,
+          "latency_ms": 0.0012909999999866084,
+          "input_tokens": 10,
+          "output_tokens": 13
+        },
+        {
+          "prompt": "What is the capital of France? Answer with one word.",
+          "expected": "Paris",
+          "response": "Reasoning-capable local response: What is the capital of France? Answer with one word.",
+          "passed": false,
+          "ttft_ms": 0.001250000000008189,
+          "latency_ms": 0.0013330000000200126,
+          "input_tokens": 10,
+          "output_tokens": 13
+        },
+        {
+          "prompt": "Return valid JSON with one key named answer and the value yes.",
+          "expected": "answer",
+          "response": "Reasoning-capable local response: Return valid JSON with one key named answer and the value yes.",
+          "passed": true,
+          "ttft_ms": 0.0013340000000194863,
+          "latency_ms": 0.0013750000000256613,
+          "input_tokens": 12,
+          "output_tokens": 15
+        },
+        {
+          "prompt": "Complete this sentence with one word: The sun rises in the ___.",
+          "expected": "east",
+          "response": "Reasoning-capable local response: Complete this sentence with one word: The sun rises in the ___.",
+          "passed": false,
+          "ttft_ms": 0.001582999999999446,
+          "latency_ms": 0.0016250000000050946,
+          "input_tokens": 12,
+          "output_tokens": 15
+        }
+      ]
+    }
+  }
+}
