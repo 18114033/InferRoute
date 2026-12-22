@@ -71,3 +71,7 @@ For the fair FP16 vs INT4 comparison, use `examples/inferroute.gguf-fp16-int4.js
 ## Important honesty rule
 
 Only claim real-model metrics after the corresponding model and command actually run. The evidence document distinguishes offline results, the real OpenAI run, and unexecuted local-model experiments.
+
+## Streamlit deployment
+
+The Streamlit entrypoint is `streamlit_app.py`. On Streamlit Community Cloud, select this repository and set **Main file path** to `streamlit_app.py`. The app works offline by default. To enable OpenAI execution, add `OPENAI_API_KEY` in the app's Streamlit Secrets; never commit the key to GitHub.
